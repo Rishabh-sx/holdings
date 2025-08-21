@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.holdings.feature.holdings.feature-holdings-release-38:/layout-v26/mtrl_calendar_month.xml",
+        "source": "com.example.holdings.feature.holdings.feature-holdings-material-1.12.0-19:/layout-v26/mtrl_calendar_month.xml"
+    },
+    {
+        "merged": "com.example.holdings.feature.holdings.feature-holdings-release-38:/layout-v26/abc_screen_toolbar.xml",
+        "source": "com.example.holdings.feature.holdings.feature-holdings-appcompat-1.7.0-1:/layout-v26/abc_screen_toolbar.xml"
+    }
+]

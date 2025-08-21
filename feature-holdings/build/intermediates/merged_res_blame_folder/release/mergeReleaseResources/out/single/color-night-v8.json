@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.holdings.feature.holdings.feature-holdings-release-38:/color-night-v8/material_timepicker_modebutton_tint.xml",
+        "source": "com.example.holdings.feature.holdings.feature-holdings-material-1.12.0-19:/color-night-v8/material_timepicker_modebutton_tint.xml"
+    },
+    {
+        "merged": "com.example.holdings.feature.holdings.feature-holdings-release-38:/color-night-v8/material_timepicker_button_stroke.xml",
+        "source": "com.example.holdings.feature.holdings.feature-holdings-material-1.12.0-19:/color-night-v8/material_timepicker_button_stroke.xml"
+    },
+    {
+        "merged": "com.example.holdings.feature.holdings.feature-holdings-release-38:/color-night-v8/material_timepicker_clockface.xml",
+        "source": "com.example.holdings.feature.holdings.feature-holdings-material-1.12.0-19:/color-night-v8/material_timepicker_clockface.xml"
+    }
+]

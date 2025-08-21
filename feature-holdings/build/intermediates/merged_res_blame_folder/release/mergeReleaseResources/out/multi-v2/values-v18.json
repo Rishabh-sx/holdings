@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.holdings.feature.holdings.feature-holdings-release-38:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/Users/rishabhsaxena/.gradle/caches/9.0-milestone-1/transforms/02b568e2340d58036f26ea0d41bb2819/transformed/appcompat-1.7.0/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.holdings.feature.holdings.feature-holdings-mergeReleaseResources-36:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/Users/rishabhsaxena/.gradle/caches/9.0-milestone-1/transforms/02b568e2340d58036f26ea0d41bb2819/transformed/appcompat-1.7.0/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

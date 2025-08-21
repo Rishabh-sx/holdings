@@ -1,0 +1,23 @@
+com.example.holdings.feature.holdings
+id btnRetry
+id errorView
+id progress
+id rvHoldings
+id summaryCard
+id summaryContent
+id swipeRefresh
+id tvAvg
+id tvClose
+id tvError
+id tvLabel
+id tvLtp
+id tvPnl
+id tvQty
+id tvSummaryTitle
+id tvSymbol
+id tvToggle
+id tvValue
+layout fragment_holdings
+layout item_holding
+layout view_summary_line
+string lib_name

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.holdings.data-release-17:/layout/notification_template_part_time.xml",
+        "source": "com.example.holdings.data-core-1.8.0-4:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "com.example.holdings.data-release-17:/layout/notification_template_part_chronometer.xml",
+        "source": "com.example.holdings.data-core-1.8.0-4:/layout/notification_template_part_chronometer.xml"
+    },
+    {
+        "merged": "com.example.holdings.data-release-17:/layout/custom_dialog.xml",
+        "source": "com.example.holdings.data-core-1.8.0-4:/layout/custom_dialog.xml"
+    }
+]

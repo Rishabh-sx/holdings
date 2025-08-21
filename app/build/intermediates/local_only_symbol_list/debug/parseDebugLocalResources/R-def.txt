@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+color md_theme_background
+color md_theme_onPrimary
+color md_theme_primary
+id container
+id toolbar
+layout activity_main
+string app_name
+style Theme.Holdings

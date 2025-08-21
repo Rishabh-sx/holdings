@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.holdings.feature.holdings.feature-holdings-release-38:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "/Users/rishabhsaxena/.gradle/caches/9.0-milestone-1/transforms/02b568e2340d58036f26ea0d41bb2819/transformed/appcompat-1.7.0/res/values-watch-v21/values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.holdings.feature.holdings.feature-holdings-mergeReleaseResources-36:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "/Users/rishabhsaxena/.gradle/caches/9.0-milestone-1/transforms/02b568e2340d58036f26ea0d41bb2819/transformed/appcompat-1.7.0/res/values-watch-v21/values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

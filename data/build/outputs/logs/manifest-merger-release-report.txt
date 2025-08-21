@@ -1,0 +1,15 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml:1:1-48
+INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml:1:1-48
+	package
+		ADDED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml:1:11-46
+		INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml
+uses-sdk
+INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml
+INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/rishabhsaxena/Desktop/HoldingsMVI/data/src/main/AndroidManifest.xml
